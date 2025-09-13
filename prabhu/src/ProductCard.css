@@ -1,0 +1,25 @@
+.Main{
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+
+.container{
+    border: 1px solid black;
+    border-radius: 5px;
+    text-align: center;
+    padding: 20px; 
+}
+
+.Name{
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(204, 128, 13);
+    font-size: 30px;
+}
+
+.Price{
+    color: blue;
+}
+.Avl{
+    color: green;
+}
